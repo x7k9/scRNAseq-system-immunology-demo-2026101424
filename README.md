@@ -1,4 +1,4 @@
-# scRNAseq-system-immunology-demo-2026101426
+# scRNAseq-system-immunology-demo-2026101424
 ## Project overview
 This repository contains R scripts for a basic scRNA-seq analysis workflow using Seurat.
 The project is designed for medical omics and systems immunology research, especially for immune cell heterogeneity analysis, quality control, clustering and marker gene visualization.
