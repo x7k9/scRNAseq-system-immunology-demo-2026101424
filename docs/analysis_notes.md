@@ -1,6 +1,6 @@
 # Analysis notes
 ## Project
-scRNAseq‑system‑immunology‑demo‑2026101426
+scRNAseq‑system‑immunology‑demo‑2026101424
 ## Research field
 Medical omics and systems immunology
 ## Data type
